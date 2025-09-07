@@ -1,5 +1,5 @@
-# lcsa
-Supplementary Files for the paper "Sensitivity analysis of nonlinear models using stiff parameter modes"
+# Last Component Sensitivity Analysis
+Sensitivity analysis of nonlinear models using stiff parameter modes
 
 General filename protocol:
 
